@@ -1,0 +1,4 @@
+interface:
+  display_name: "演出海报设计灵感检索与分析"
+  short_description: "中日英三语检索演出海报，溯源去重，拆解视觉设计并生成灵感板"
+  default_prompt: "用 $gig-poster-research 搜集近期日本地下偶像拼盘演出的海报，按风格建立灵感板并给出原创方向。"
