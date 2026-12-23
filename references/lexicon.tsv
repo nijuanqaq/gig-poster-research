@@ -1,0 +1,91 @@
+分组	中文	日文	英文	别名
+演出	演出海报	ライブフライヤー	gig poster	演唱会,公演,演出,演唱會
+演出	地下偶像	地下アイドル	Japanese underground idol live	地偶,地下偶像,ライブアイドル,地下ドル,chika idol,live idol
+演出	偶像演出	アイドルライブ	idol concert	アイドル,偶像,idol show
+演出	拼盘演出	対バンライブ	multi-act show	拼盘,拼盤,对邦,联合演出,対バン,対盤,対ばん,ツーマン,聯合演出,taiban
+演出	偶像大型联合演出	アイドルフェス	idol festival	大型拼盘,アイドル対バン
+演出	生诞祭	生誕祭ライブ	idol birthday live	生日,生诞,生誕,バースデー,birthday
+演出	周年纪念	周年記念ライブ	anniversary concert	周年,纪念公演,anniversary
+演出	毕业公演	卒業公演	graduation concert	毕业,卒業,畢業,graduation
+演出	乐队现场	バンドライブ	band gig	乐队,樂隊,バンド,band show
+演出	巡演	ライブツアー	concert tour	巡回,ツアー,tour poster
+演出	小型现场演出	ライブハウス	live house gig	live house,livehouse
+演出	音乐节	音楽フェス	music festival	音乐祭,音樂節,音楽祭,フェス,festival
+演出	视觉系演出	ヴィジュアル系ライブ	visual kei gig	视觉系,ビジュアル系,V系,visual kei,ヴィジュアル系
+演出	DJ 派对	DJイベント	DJ party	dj,俱乐部,クラブイベント,rave
+演出	电子音乐	電子音楽イベント	electronic music event	电音,テクノ,techno,edm,電子音樂
+演出	二次元音乐活动	アニソンイベント	anime music event	二次元音乐,动漫音乐,アニクラ,アニソン,anisong
+风格	千禧复古	Y2Kデザイン	Y2K	y2k,千禧
+风格	赛博	サイバー	cyber	cyber,赛博朋克,賽博
+风格	水感拟物	フルティガーエアロ	Frutiger Aero	aero,水感,果冻拟物
+风格	日系亚文化	サブカル系	Japanese subculture	亚文化,サブカル,subculture
+风格	地雷系	地雷系	jirai kei	地雷,jirai
+风格	量产型	量産型	ryousangata	量产,量産,ryosangata
+风格	哥特	ゴシック	gothic	哥德,ゴス,goth
+风格	视觉系	ヴィジュアル系	visual kei	视觉系,視覺系,V系,ビジュアル系
+风格	朋克	パンク	punk	龐克,朋客
+风格	日系二次元	アニメ調	anime illustration	动漫,二次元,アニメ,anime
+风格	电波系	電波系	denpa	电波,電波
+风格	瑞士国际主义	スイススタイル	Swiss typography	瑞士,国际主义,スイス,swiss,international style
+风格	极简主义	ミニマル	minimalist	极简,極簡,minimal
+风格	粗粝做旧	グランジ	grunge	做旧,粗粝
+风格	实验性排版	実験的タイポグラフィ	experimental typography	实验排版,实验性,实验字体
+风格	解构主义	脱構築	deconstructivism	解构,解構,deconstructed
+风格	3D 抽象	3DCG 抽象	abstract 3D	3d,立体,三维
+风格	液态金属	リキッドメタル	liquid chrome	液态,镀铬,メタリック,chrome,liquid metal
+风格	未来主义	近未来	futuristic	未来,未来感,futurism
+配色	蓝白	青と白	blue and white	蓝白,白蓝,藍白,青白,青×白,水色と白,blue white,blue-white
+配色	黑红	黒と赤	black and red	黑红,黑紅,红黑,黒赤,赤黒,黒×赤,red black,black red,black-red
+配色	粉黑	ピンクと黒	pink and black	黑粉,粉黑,ピンク×黒
+配色	青柠绿	ライムグリーン	acid green	荧光绿,酸性绿,lime green
+配色	冰蓝	アイスブルー	ice blue	浅蓝,水色,天蓝,sky blue
+配色	银色	シルバー	silver	银白,银灰,银蓝
+配色	粉彩	パステルカラー	pastel	马卡龙,低饱和,パステル
+配色	霓虹	ネオンカラー	neon	荧光,ネオン
+配色	黑白	モノクロ	monochrome	黑白,白黑,black and white
+配色	群青	ウルトラマリン	ultramarine	钴蓝,深蓝
+配色	双色套印	二色刷り	duotone	双色,二色
+构图	中心人像	人物中央配置	centered portrait	人像居中,单人,肖像,写真,portrait
+构图	人物矩阵	出演者一覧	lineup grid	阵容,阵列,阵容墙,アー写一覧,line-up,lineup
+构图	对角线	斜め構図	diagonal composition	斜切,对角,倾斜,斜め,diagonal
+构图	非对称网格	非対称グリッド	asymmetric grid	网格,栅格,グリッド,grid
+构图	中轴对称	左右対称	axial symmetry	对称,対称,symmetry
+构图	满版文字	文字組み	type-led poster	大字报,纯文字,满版,纯排版
+构图	拼贴	コラージュ	collage	剪贴,撕贴
+构图	大留白	余白	negative space	留白
+构图	多舞台分栏	ステージ別	multi-stage lineup	分栏,多舞台,分区
+字体	明朝体	明朝体	Mincho serif	宋体,明朝,mincho
+字体	黑体	角ゴシック体	sans serif	无衬线,ゴシック体,sans-serif
+字体	圆体	丸ゴシック	rounded type	圆黑,丸ゴ,rounded
+字体	手写字	手書き文字	hand lettering	手写,手書,手绘字,handwritten
+字体	窄体大写	長体欧文	condensed capitals	窄体,长体,condensed
+字体	哥特花体	ブラックレター	blackletter	哥特字,黑信体,fraktur
+字体	像素字	ドットフォント	pixel type	像素,ドット絵,pixel
+字体	立体字	立体ロゴ	3D lettering	立体标题,3d字,金属字
+字体	竖排	縦組み	vertical type	纵排,縦書き,vertical text
+图形	水泡	水滴	water bubbles	泡泡,气泡,水珠,bubbles
+图形	透明玻璃	透過ガラス	translucent glass	玻璃,透明,ガラス,glass
+图形	十字星芒	十字のきらめき	starburst	星芒,闪光,キラキラ,sparkle
+图形	缎带蕾丝	リボン レース	ribbon lace	蕾丝,蝴蝶结,リボン,lace trim
+图形	破纸边缘	破れた紙	torn paper	撕纸,破纸
+图形	铬金属	クロームメッキ	chrome texture	镜面,镀铬,クローム
+图形	界面窗口	ウィンドウ枠	retro UI	界面,窗口,视窗
+图形	荆棘玫瑰	茨と薔薇	thorn rose	荆棘,玫瑰,薔薇
+图形	手绘插画	手描きイラスト	hand drawn illustration	插画,イラスト
+质感	网点	網点	halftone	半调,网点,スクリーントーン
+质感	复印噪点	コピー機のかすれ	photocopy grain	复印,噪点,颗粒,grain,xerox
+质感	光晕	光彩	glow	辉光,发光,柔光,bloom
+质感	纸张纤维	紙の質感	paper grain	纸纹,纸张,纸质,纸感
+质感	扫描线	走査線	scanlines	扫描,crt
+质感	渐变网格	グラデーションメッシュ	gradient mesh	渐变,グラデーション,gradient
+质感	色差偏移	色収差	chromatic aberration	色散,错版,色差,rgb split
+质感	高光反射	鏡面反射	specular highlights	反射,高光,反光
+地域	日本	日本	Japan	日系,日本,日式,japanese
+地域	中国	中国	China	国内,华语,中国大陆,中国
+地域	韩国	韓国	Korea	韩国,韩系,韓國
+溯源	海报设计	ポスターデザイン	poster design	海报,海報,ポスター,poster
+溯源	演出传单	告知フライヤー	concert flyer	传单,フライヤー,flyer
+溯源	主视觉	キービジュアル	key visual	主视觉,メインビジュアル
+溯源	设计案例	制作実績	design portfolio	商业,设计案例,実績,portfolio
+溯源	设计委托	デザインを担当	commissioned design	委托,商用,commissioned
+溯源	官方发布	公式告知	official announcement	官方,公式,official
