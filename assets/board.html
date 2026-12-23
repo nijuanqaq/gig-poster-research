@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>演出海报视觉研究</title>
+<style>
+:root{--bg:#f6f5f0;--ink:#181917;--hit:#eb4828;--rule:#cccac0;--mut:#565952;--mono:Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 Arial,"PingFang SC","Microsoft YaHei",sans-serif}main{width:min(1480px,92%);margin:auto}
+a,button,input,select{color:inherit;font:inherit}a{text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#b73419}button,select,summary{cursor:pointer}button,select,input{background:transparent;border:1px solid var(--rule);padding:8px 13px;border-radius:3px;min-width:0}
+button:hover,button[aria-pressed=true]{color:white;background:var(--ink)}:focus-visible{outline:3px solid var(--hit);outline-offset:3px}
+.mono,small,.kicker{font:12px/1.5 var(--mono);letter-spacing:.06em}.mast,nav,.row,.filters,.foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.mast{padding:22px 0;border-bottom:2px solid;justify-content:space-between}nav a{text-decoration:none;font-size:14px}.brand{display:flex;align-items:center;gap:12px;font:bold 14px var(--mono);letter-spacing:.09em}
+.mark{width:38px;height:24px;background:repeating-linear-gradient(108deg,var(--hit) 0 5px,transparent 5px 8px);transform:skew(-4deg)}
+header{display:grid;grid-template-columns:1.55fr 1fr;gap:8%;align-items:center;padding:45px 0 34px}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4.4vw,76px);line-height:1.17;letter-spacing:-.048em;margin:12px 0 4px;text-wrap:balance}
+.kicker{color:#a72912;font-weight:700}.lead{font-size:16px;max-width:42em}.lead small{display:block;margin-top:12px;color:var(--mut)}
+section{scroll-margin:15px}h2{font-size:clamp(25px,2.5vw,42px);letter-spacing:-.04em;line-height:1.3}.sec{padding:30px 0 20px;margin-top:56px;border-top:2px solid}
+.filters{border-block:1px solid var(--rule);padding:14px 0;gap:10px;font-size:14px}.filters input{flex:1;max-width:330px}.filters select{max-width:55%}.filters .mono{margin-left:auto}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px 22px;margin:25px auto}
+#grid.pair{grid-template-columns:repeat(2,minmax(0,1fr))}article{min-width:0;overflow-wrap:anywhere}
+.stage{position:relative;background:#e7e6df;height:clamp(325px,33vw,545px);overflow:hidden;display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--ink);padding:28px 15px}
+.stage img{width:100%;height:100%;object-fit:contain}.stage .stamp{position:absolute;top:7px;left:9px;font:bold 11px var(--mono);letter-spacing:.08em}
+.svg{height:100%;max-width:100%;filter:drop-shadow(0 6px 8px #151a2519)}.stage:hover .svg,.stage:hover img{outline:1px solid var(--ink)}
+.swatches{display:flex;margin:13px 0 20px;gap:3px}.swatches button{flex:1;border:0;border-radius:0;padding:0;font:11px var(--mono);text-align:left}
+.swatches span{display:block;height:26px;margin-bottom:6px;box-shadow:inset 0 0 0 1px #0001}.swatches button:hover span{outline:1px solid}
+h3{font-size:21px;line-height:1.35;margin:8px 0 9px;letter-spacing:-.025em}.tag{font-size:13px;color:var(--mut)}.take{font-size:15px;margin:13px 0 17px}.row{justify-content:space-between;gap:6px}
+details{border-block:1px solid var(--rule);margin:14px 0 0;padding:10px 0;font-size:14px}summary{font-weight:bold}summary:hover{color:#b73419}dl{margin:10px 0}dt{font-weight:bold;margin-top:11px}dd{margin:3px 0;color:#343831}details p{margin-top:10px}
+.set{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.idea{border-top:1px solid;padding:14px 2px}.big{font:bold 48px/1 var(--mono);letter-spacing:-.1em;color:var(--hit)}.idea h3{font-size:25px;margin:12px 0}
+.resource{border-top:1px solid var(--rule);padding:15px 0}.resource p{font-size:14px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:610px;text-align:left}td,th{border-bottom:1px solid var(--rule);padding:9px}th{background:#e7e6df;font-size:13px}td:last-child,td:first-child{color:var(--mut);font-size:13px}
+.foot{padding:30px 0;margin-top:45px;border-top:2px solid;justify-content:space-between}.note{color:var(--mut);font-size:13px;margin-top:10px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:9px 18px;border-radius:6px;z-index:3}#toast:empty{display:none}
+@media(max-width:800px){header{display:block;padding:28px 0}.lead{margin-top:18px}.mast{gap:8px;padding:14px 0}nav{gap:14px}.filters input{max-width:none;min-width:145px}#grid.pair{grid-template-columns:1fr}.stage{height:420px}.filters .mono{margin-left:0}}
+@media print{body{background:white;font-size:10pt}main{width:100%}.filters,nav,#toast{display:none}.stage{height:85mm}.sec{margin-top:12px}.swatches span,.stage,.mark{print-color-adjust:exact}#grid,#grid.pair{display:block}article{break-inside:avoid;margin-bottom:20px}h2,h3,dt{break-after:avoid}dd{break-inside:avoid}}
+</style></head><body><main id="top">
+<div class="mast"><div class="brand"><span class="mark"></span>LIVE / POSTER STUDIES</div><nav><a href="#works">作品</a><a href="#ideas">原创方向</a><a href="#words">关键词</a><a href="#tools">素材与字体</a></nav></div>
+<header><div><div class="kicker" id="date"></div><h1 id="title"></h1></div><div class="lead"><p id="summary"></p><small id="numbers"></small></div></header>
+<section id="works"><div class="filters"><select id="style" aria-label="选择风格"></select><input type="search" id="q" placeholder="查找作品、字体、设计师" aria-label="查找作品"><button id="open" aria-pressed="false">展开拆解</button><button id="reset">重置</button><span class="mono" id="stat" aria-live="polite"></span></div>
+<p class="note" id="limits"></p><div id="grid"></div><p class="note" id="coverage"></p></section>
+<section id="ideas"><div class="sec"><div class="kicker">02 / CONCEPTS</div><h2>原创方向</h2></div><div id="routes" class="set"></div></section>
+<section id="words"><div class="sec"><div class="kicker">03 / SEARCH TERMS</div><h2>三语检索词</h2></div><div class="scroll"><table><thead><tr><th>分类</th><th>中文</th><th>日本語</th><th>English</th><th>用途</th></tr></thead><tbody id="terms"></tbody></table></div></section>
+<section id="tools"><div class="sec"><div class="kicker">04 / RESOURCES</div><h2>素材与字体</h2></div><div class="set" id="res"></div></section>
+<div class="foot"><p id="rights"></p><a href="#top">回到顶部 ↑</a></div></main><div id="toast" role="status"></div>
+<script id="dataset" type="application/json">__CATALOG__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),d=JSON.parse(el('dataset').textContent),b=d.brief,ed=d.editorial,A=d.works;
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const set=(id,val)=>el(id).textContent=val;
+const link=(url,label)=>`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(label)} ↗</a>`;
+const num=n=>String(n).padStart(2,'0');
+const tags=[...new Set(A.map(x=>x.style))], embedded=A.filter(x=>x.media).length;
+document.title=b.topic;set('title',b.topic);set('summary',ed.summary);
+set('date','01 / MOODBOARD     '+b.as_of.replaceAll('-','.'));
+set('numbers',num(A.length)+' 件作品　 /　'+num(tags.length)+' 种风格　 /　'+num(ed.directions.length)+' 个原创方向');
+set('rights',d.rights);set('coverage',ed.coverage);
+set('limits',[d.shortfall,embedded+' 件嵌图，'+(A.length-embedded)+' 件用版式示意。点击画面打开原作，点击色块复制近似 HEX。制作步骤为建议。'].filter(Boolean).join('　'));
+el('style').add(new Option('全部风格',''));tags.forEach(t=>el('style').add(new Option(t,t)));
+const list=(obj,fields)=>'<dl>'+Object.entries(fields).map(([k,v])=>`<dt>${e(v)}</dt><dd>${e(obj[k])}</dd>`).join('')+'</dl>';
+const swatch=colors=>'<div class="swatches">'+colors.map(c=>`<button data-copy="${c}" title="复制 ${c}"><span style="background:${c}"></span>${c}</button>`).join('')+'</div>';
+function diagram(m){
+ const w=600,h=Math.round(w*m.size[1]/m.size[0]);
+ let svg=`<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="版式示意"><rect width="100%" height="100%" fill="${m.palette[0]}"/>`;
+ for(let [x,y,a,b,t,c,k] of m.layout){
+  x*=w/100;y*=h/100;a*=w/100;b*=h/100;
+  if(k==='oval')svg+=`<ellipse cx="${x+a/2}" cy="${y+b/2}" rx="${a/2}" ry="${b/2}" fill="${c}"/>`;
+  if(k==='box'||k==='line')svg+=`<rect x="${x}" y="${y}" width="${a}" height="${b}" fill="${c}"/>`;
+  if(t){
+   const dark=[1,3,5].reduce((s,i)=>s+parseInt(c.slice(i,i+2),16),0)<380;
+   const fs=Math.min(b*.81,a/Math.max(1,Array.from(t).reduce((n,ch)=>n+(ch.charCodeAt(0)>255?1:.62),0))*.94);
+   svg+=`<text x="${x+a/2}" y="${y+b/2+fs*.34}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="${k==='type'?c:dark?'#fff':'#152027'}">${e(t)}</text>`;
+  }
+ }
+ return svg+'</svg>';
+}
+let expanded=false;
+function card(m){
+ const picture=m.media?`<img loading="lazy" alt="${e(m.title)}" src="${m.media}">`:diagram(m);
+ return `<article><a class="stage" title="查看原作" href="${e(m.source)}" target="_blank" rel="noopener noreferrer">${picture}<span class="stamp">${e(m.id)} / ${m.media?'作品':'版式示意'}</span></a>
+ ${swatch(m.palette)}<div class="row"><span class="kicker">${e(m.style)}</span><small>${e(m.event_date||m.published||'日期未核实')}</small></div>
+ <h3>${e(m.title)}</h3><div class="tag">${e(m.designer)}　 /　${e(m.event)} · ${e(m.region)}</div>
+ <p class="take">${e(m.notes.transfer)}</p><div class="row">${link(m.source,'原作与署名')}${m.image_link?link(m.image_link,'查看大图'):''}<small>${m.size.join(' × ')} PX</small></div>
+ <details ${expanded?'open':''}><summary>设计拆解与来源</summary>
+ <p>${e(m.publisher)}　·　${e(m.status)}　·　${e(m.period)}<br>发布　${e(m.published||'未核实')}　 演出　${e(m.event_date||'未核实')}<br>${e(m.checked)} 核验　${e(m.evidence)} ${e(m.panel)}</p>
+ <p>${e(m.classic_note)} ${e(m.comparison)}</p>${list(m.notes,d.fields)}</details></article>`;
+}
+function render(){
+ let q=el('q').value.trim().toLowerCase(),style=el('style').value;
+ const shown=A.filter(m=>(!style||style===m.style)&&[m.title,m.designer,m.publisher,m.style,m.event,...m.tags,...Object.values(m.notes),...m.palette].join(' ').toLowerCase().includes(q));
+ el('grid').className=shown.length<=2?'pair':'';
+ el('grid').innerHTML=shown.map(card).join('')||'<p>没有匹配的作品。可重置筛选。</p>';set('stat',num(shown.length)+' / '+num(A.length));
+}
+function fromHash(){const s=new URLSearchParams(location.hash.slice(1)).get('style');if(tags.includes(s)){el('style').value=s;render()}}
+el('style').onchange=render;el('q').oninput=render;
+el('open').onclick=()=>{expanded=!expanded;el('open').setAttribute('aria-pressed',expanded);set('open',expanded?'收起拆解':'展开拆解');document.querySelectorAll('details').forEach(x=>x.open=expanded)};
+el('reset').onclick=()=>{el('style').value=el('q').value='';render()};
+window.addEventListener('hashchange',fromHash);render();fromHash();
+el('routes').innerHTML=ed.directions.map((x,i)=>`<article class="idea"><div class="big">${num(i+1)}</div><h3>${e(x.name)}</h3>${swatch((x.palette.match(/#[0-9a-fA-F]{6}/g)||[]).slice(0,5))}${list(x,d.ideas)}</article>`).join('');
+el('terms').innerHTML=b.terms.map(r=>'<tr>'+r.map(x=>'<td>'+e(x)+'</td>').join('')+'</tr>').join('');
+el('res').innerHTML=ed.resources.map(x=>`<article class="resource"><span class="kicker">${e(x.kind)}　 /　${e(x.rights)}</span><h3>${link(x.url,x.name)}</h3><p>${e(x.use)}</p><p class="note">${e(x.terms)} ${x.license_url?link(x.license_url,'许可')+' '+e(x.checked):''}</p></article>`).join('');
+let timer;
+document.addEventListener('click',async ev=>{let v=ev.target.closest('[data-copy]')?.dataset.copy;if(!v)return;
+ try{await navigator.clipboard.writeText(v);set('toast','已复制 '+v)}catch{window.prompt('复制色值',v)}
+ clearTimeout(timer);timer=setTimeout(()=>set('toast',''),1800)});
+</script></body></html>
